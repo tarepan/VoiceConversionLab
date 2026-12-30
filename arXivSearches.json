@@ -6806,5 +6806,13 @@
       "version": "1"
     },
     "status": "candidate"
+  },
+  {
+    "id": {
+      "repository": "arXiv",
+      "article": "2612.45736",
+      "version": "1"
+    },
+    "status": "candidate"
   }
 ]
